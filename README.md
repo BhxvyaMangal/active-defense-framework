@@ -93,6 +93,7 @@ This project is developed for educational and cybersecurity research purposes. U
 **Project:** Active Defense Framework for Breach-Time Data Protection
 
 SCREENSHOTS:   <img width="1600" height="729" alt="ss1" src="https://github.com/user-attachments/assets/1f7c15ca-5897-4e11-8edf-d7e55bfb7d7f" />
+<img width="1600" height="873" alt="ss2" src="https://github.com/user-attachments/assets/b9ce628b-5a95-4cbb-9a2d-b5b039e69400" />
 
 
 
