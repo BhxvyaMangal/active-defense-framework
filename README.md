@@ -43,7 +43,7 @@ It detects suspicious activities using risk-based monitoring and activates defen
 Clone the repository:
 
 ```bash
-git clone https://github.com/BhxvyaMangal/active-defense-framework.git
+git clone https://github.com/BhxvyaMangal/active-defense-framework.git](https://github.com/BhxvyaMangal/active-defense-framework.git
 ```
 
 Move into the project directory:
